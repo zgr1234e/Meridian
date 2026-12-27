@@ -1,1 +1,2 @@
+c3e84b62b5e2a853a45e5842fee6790283ccb3e2deeefd188a7c1bfdd2dc1696  Meridian-Windows-x64.zip
 c3e84b62b5e2a853a45e5842fee6790283ccb3e2deeefd188a7c1bfdd2dc1696  Meridian-3.8.10-Windows-x64.zip
